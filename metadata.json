@@ -1,0 +1,6 @@
+{
+  "name": "Ruangan Operator 3D — Studio GLB",
+  "description": "Model 3D interaktif ruangan operator dan admin berskala nyata 1:1 lengkap dengan workstation, kursi ergonomis, pencahayaan realistis, dan ekspor format GLB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
